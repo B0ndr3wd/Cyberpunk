@@ -78,3 +78,24 @@ body {
 .bouton:hover img {
     filter: brightness(70%);
 }
+
+.content-2 {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    margin: 50px 50px;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.4;
+    font-family: 'Rajdhani-bold';
+}
+
+.photo {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+}
+
+.texte {
+    max-width: 800px;
+}
