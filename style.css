@@ -106,3 +106,39 @@ body {
 .texte {
     max-width: 800px;
 }
+
+.home-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+.home-button img {
+    width: 40px;
+    height: 40px;
+    transition: 0.3s;
+}
+
+.home-button:hover img {
+    transform: scale(1.2);
+}
+
+.home-button {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: #a100f2;
+    border: 1px solid #a100f2;
+    border-radius: 12px;
+    padding: 10px 20px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 20px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    color: white;
+    background-color: #a100f2;
+    box-shadow: 0 0 15px #a100f2;
+}
